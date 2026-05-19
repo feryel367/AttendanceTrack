@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_deep"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingTop="52dp"
+        android:paddingBottom="32dp">
+
+        <!-- ── TOP BAR ── -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="32dp">
+
+            <ImageView
+                android:layout_width="36dp"
+                android:layout_height="30dp"
+                android:src="@drawable/ic_tekup_logo"
+                android:scaleType="fitCenter"
+                android:contentDescription="@null"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:paddingStart="12dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="AttendTrack"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_primary"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Teacher Portal"
+                    android:textSize="11sp"
+                    android:textColor="@color/accent_teal"/>
+            </LinearLayout>
+
+            <!--
+                tvAvatar : initiale du nom de l'enseignant connecté.
+                Mis à jour dynamiquement dans TeacherDashboardActivity.loadTeacherName()
+                → remplace le "N" statique par la vraie première lettre du nom.
+            -->
+            <TextView
+                android:id="@+id/tvAvatar"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:text="?"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="@color/accent_teal"
+                android:gravity="center"
+                android:background="@drawable/bg_avatar"/>
+        </LinearLayout>
+
+        <!-- ── WELCOME BANNER ── -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_banner_teal"
+            android:padding="20dp"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Welcome back,"
+                android:textSize="13sp"
+                android:textColor="#B2F5F0"
+                android:layout_marginBottom="2dp"/>
+
+            <TextView
+                android:id="@+id/tvWelcome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Prof."
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Manage your classes and track attendance."
+                android:textSize="12sp"
+                android:textColor="#CCF5F2"/>
+        </LinearLayout>
+
+        <!-- ── QUICK ACTIONS ── -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="QUICK ACTIONS"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_muted"
+            android:letterSpacing="0.15"
+            android:layout_marginBottom="14dp"/>
+
+        <LinearLayout
+            android:id="@+id/btnAttendance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/bg_action_card"
+            android:padding="18dp"
+            android:layout_marginBottom="12dp"
+            android:clickable="true"
+            android:focusable="true">
+
+            <LinearLayout
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:gravity="center"
+                android:background="@drawable/bg_icon_teal">
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:src="@drawable/ic_check_list"
+                    android:contentDescription="@null"/>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:paddingStart="14dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Manage Attendance"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_primary"
+                    android:layout_marginBottom="2dp"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Mark students present or absent"
+                    android:textSize="11sp"
+                    android:textColor="@color/text_muted"/>
+            </LinearLayout>
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:src="@drawable/ic_chevron_right"
+                android:contentDescription="@null"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/btnReports"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/bg_action_card"
+            android:padding="18dp"
+            android:layout_marginBottom="28dp"
+            android:clickable="true"
+            android:focusable="true">
+
+            <LinearLayout
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:gravity="center"
+                android:background="@drawable/bg_icon_purple">
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:src="@drawable/ic_chart"
+                    android:contentDescription="@null"/>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:paddingStart="14dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="View Reports"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_primary"
+                    android:layout_marginBottom="2dp"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Session history and statistics"
+                    android:textSize="11sp"
+                    android:textColor="@color/text_muted"/>
+            </LinearLayout>
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:src="@drawable/ic_chevron_right"
+                android:contentDescription="@null"/>
+        </LinearLayout>
+
+        <!-- ── TODAY'S SESSION ── -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TODAY'S SESSION"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_muted"
+            android:letterSpacing="0.15"
+            android:layout_marginBottom="14dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3">
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical" android:gravity="center"
+                android:background="@drawable/bg_stat_card" android:padding="14dp" android:layout_marginEnd="6dp">
+                <TextView android:id="@+id/tvTotalStudents" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="—" android:textSize="22sp"
+                    android:textStyle="bold" android:textColor="@color/accent_teal"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Students" android:textSize="10sp" android:textColor="@color/text_muted"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical" android:gravity="center"
+                android:background="@drawable/bg_stat_card" android:padding="14dp" android:layout_marginEnd="6dp">
+                <TextView android:id="@+id/tvPresentCount" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="—" android:textSize="22sp"
+                    android:textStyle="bold" android:textColor="#4CAF82"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Present" android:textSize="10sp" android:textColor="@color/text_muted"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical" android:gravity="center"
+                android:background="@drawable/bg_stat_card" android:padding="14dp">
+                <TextView android:id="@+id/tvAbsentCount" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="—" android:textSize="22sp"
+                    android:textStyle="bold" android:textColor="#E57373"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Absent" android:textSize="10sp" android:textColor="@color/text_muted"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- ── ALL SESSIONS ── -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ALL SESSIONS (cumulative)"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_muted"
+            android:letterSpacing="0.15"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="14dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3">
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical" android:gravity="center"
+                android:background="@drawable/bg_stat_card" android:padding="14dp" android:layout_marginEnd="6dp">
+                <TextView android:id="@+id/tvTotalSessions" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="—" android:textSize="22sp"
+                    android:textStyle="bold" android:textColor="@color/accent_teal"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Sessions" android:textSize="10sp" android:textColor="@color/text_muted"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical" android:gravity="center"
+                android:background="@drawable/bg_stat_card" android:padding="14dp" android:layout_marginEnd="6dp">
+                <TextView android:id="@+id/tvGlobalPresent" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="—" android:textSize="22sp"
+                    android:textStyle="bold" android:textColor="#4CAF82"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Présences" android:textSize="10sp" android:textColor="@color/text_muted"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical" android:gravity="center"
+                android:background="@drawable/bg_stat_card" android:padding="14dp">
+                <TextView android:id="@+id/tvGlobalRate" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="—" android:textSize="22sp"
+                    android:textStyle="bold" android:textColor="#9B8ADB"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Taux global" android:textSize="10sp" android:textColor="@color/text_muted"/>
+            </LinearLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

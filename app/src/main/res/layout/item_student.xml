@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- item_student.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:background="@drawable/bg_action_card"
+    android:padding="14dp"
+    android:layout_marginBottom="8dp"
+    android:clickable="true"
+    android:focusable="true">
+
+    <!-- Initiale de l'étudiant (avatar circle) -->
+    <TextView
+        android:id="@+id/tvInitial"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:gravity="center"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="@color/accent_teal"
+        android:background="@drawable/bg_avatar"
+        android:layout_marginEnd="12dp"/>
+
+    <!-- Nom de l'étudiant -->
+    <TextView
+        android:id="@+id/tvName"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"/>
+
+    <!-- Badge statut (remplace la checkbox invisible) -->
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Absent"
+        android:textSize="10sp"
+        android:textStyle="bold"
+        android:textColor="#E57373"
+        android:background="@drawable/bg_status_absent"
+        android:paddingHorizontal="10dp"
+        android:paddingVertical="5dp"
+        android:layout_marginEnd="10dp"/>
+
+    <!-- CheckBox stylisée — toujours visible sur fond sombre -->
+    <CheckBox
+        android:id="@+id/cbPresent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:buttonTint="@color/accent_teal"
+        android:scaleX="1.2"
+        android:scaleY="1.2"/>
+
+</LinearLayout>

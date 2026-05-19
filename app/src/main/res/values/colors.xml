@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ── BACKGROUNDS ── -->
+    <color name="bg_deep">#0F1117</color>          <!-- page background (near-black) -->
+    <color name="bg_card">#1A1D27</color>           <!-- card surface -->
+    <color name="bg_input">#22263A</color>          <!-- input field bg -->
+    <color name="bg_input_focus">#2A2F48</color>    <!-- focused input bg -->
+
+    <!-- ── ACCENT / BRAND ── -->
+    <color name="accent_teal">#1ECFC4</color>       <!-- primary teal – Tek'Up brand -->
+    <color name="accent_teal_dark">#17A69C</color>  <!-- pressed state -->
+    <color name="accent_teal_10">#1ECFC41A</color>  <!-- 10% alpha tint -->
+
+    <!-- ── TEXT ── -->
+    <color name="text_primary">#F0F2FF</color>      <!-- headings / primary labels -->
+    <color name="text_muted">#8B92B8</color>        <!-- secondary / label text -->
+    <color name="text_hint">#4E5270</color>         <!-- placeholder / hint -->
+
+    <!-- ── UTILITY ── -->
+    <color name="white">#FFFFFF</color>
+    <color name="divider">#252840</color>
+    <color name="badge_bg">#1ECFC41A</color>        <!-- teal at 10% for badge -->
+    <color name="icon_tint">#6B7299</color>
+    <color name="error_red">#E57373</color>
+</resources>
